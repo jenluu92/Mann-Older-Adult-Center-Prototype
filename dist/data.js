@@ -2,13 +2,13 @@
 export const pair = (en,es) => ({en,es});
 export const programs = [
  {id:'art',name:pair('Art Class','Clase de arte'),icon:'palette',color:'rose',source:'supplied',
-  sessions:[{day:1,start:600,end:720},{day:5,start:600,end:720}],instructor:pair('Marilyn Rodriguez','Marilyn Rodriguez'),
+  sessions:[{day:1,start:600,end:720},{day:5,start:600,end:720}],instructor:pair('Clara Marlowe','Clara Marlowe'),
   description:pair('Join us for a relaxing open studio session where you can explore painting, drawing, and other creative activities. All skill levels are welcome — whether you’re just starting or have years of experience, this is your space to create.','Únete a nosotros para una sesión relajante de estudio abierto donde podrás explorar la pintura, el dibujo y otras actividades creativas. Todos los niveles son bienvenidos — ya sea que estés comenzando o tengas años de experiencia, este es tu espacio para crear.')},
  {id:'yoga',name:pair('Chair Yoga','Yoga en silla'),icon:'yoga',color:'lavender',source:'supplied',
   sessions:[{day:2,start:630,end:690}],instructor:pair('Yoga 4 Philly (presented by WellCare)','Yoga 4 Philly (presentado por WellCare)'),
   description:pair('Gentle movement designed to build strength, improve balance, and bring peace of mind. Perfect for all skill levels — enjoy the benefits of yoga with the comfort and support of a chair.','Movimiento suave diseñado para aumentar la fuerza, mejorar el equilibrio y brindar paz mental. Perfecto para todos los niveles — disfruta de los beneficios del yoga con la comodidad y el apoyo de una silla.')},
  {id:'computer',name:pair('Beginner Computer Classes','Clases de computación para principiantes'),icon:'computer',color:'sky',source:'supplied',
-  sessions:[{day:4,start:600,end:660}],instructor:pair('Karen Rodriguez','Karen Rodriguez'),
+  sessions:[{day:4,start:600,end:660}],instructor:pair('Ana Bellfield','Ana Bellfield'),
   description:pair('Learn the basics of using a computer in a welcoming, hands-on environment. Whether you’re new to technology or want to build confidence using the internet, email, and everyday programs, this class helps you feel comfortable and connected.','Aprenda los conceptos básicos del uso de una computadora en un entorno acogedor y práctico. Ya sea que sea nuevo en la tecnología o desee ganar confianza usando el internet, correo electrónico y programas diarios, esta clase lo ayudará a sentirse cómodo y conectado.')},
  {id:'billiards',name:pair('Billiards','Billar'),icon:'billiards',color:'mint',source:'fictional',
   sessions:[{day:2,start:780,end:840},{day:4,start:780,end:840}],
